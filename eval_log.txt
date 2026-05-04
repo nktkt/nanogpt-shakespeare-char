@@ -1,0 +1,11 @@
+step 0: train loss 4.2882, val loss 4.2813
+step 200: train loss 2.1527, val loss 2.2068
+step 400: train loss 1.6494, val loss 1.8101
+step 600: train loss 1.4469, val loss 1.6518
+step 800: train loss 1.3386, val loss 1.5634
+step 1000: train loss 1.2645, val loss 1.5282
+step 1200: train loss 1.2027, val loss 1.4969
+step 1400: train loss 1.1556, val loss 1.4746
+step 1600: train loss 1.1170, val loss 1.4613
+step 1800: train loss 1.0923, val loss 1.4471
+step 2000: train loss 1.0732, val loss 1.4537

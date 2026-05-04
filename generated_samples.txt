@@ -1,0 +1,45 @@
+================================================================
+Generated samples from char-level GPT trained on Tiny Shakespeare
+================================================================
+Model:    6 layers, 6 heads, n_embd=384, ~10.65M params
+Training: 2000 iters on Apple Silicon (MPS), fp32
+Prompt:   "ROMEO:"
+Sampler:  temperature=default (0.8), top_k=default (200), seed=42
+================================================================
+
+--- Sample 1 ---
+ROMEO:
+Royal sir, I'll tell thee this wife.
+
+FRIAR LAURENCE:
+My lord, I have high'd Catesby thee.
+
+FRIAR LAURENCE:
+I think, I have heard it not steal'd.
+
+ROMEO:
+Romeo, cousin, nor good man, and dear better;
+And the summer of measure prayers to the head.
+
+ROMEO:
+I do beseech your honour with chances it far
+
+--- Sample 2 ---
+ROMEO:
+I wish her heart, and all all my mother is dead.
+
+HENRY BOLINGBROKE:
+Come, my general brother, and reverend your honour.
+
+RICHARD:
+My grace as the canst of it.
+
+RATCLIFF:
+Now, my lord.
+
+KING RICHARD II:
+When I will dispatch my hands: I think at my words.
+
+EXTON:
+We are sent for the messenger:
+Then
